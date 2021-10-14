@@ -6,4 +6,4 @@
 
 ## 診断結果
 
-[https://github.com/PaladinknightMURAKAMI/assessment-/wiki/Results](Results)
+[こちら](https://github.com/PaladinknightMURAKAMI/assessment-/wiki/Results)
